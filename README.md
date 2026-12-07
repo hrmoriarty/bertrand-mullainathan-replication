@@ -16,7 +16,7 @@ Bertrand, Marianne, and Mullainathan, Sendhil. Replication data for: Are Emily a
 
 COPYRIGHT 2004 American Economic Association
 
-The data are licensed under the Creative Commons Attribution 4.0 International License (CC BY 4.0): https://creativecommons.org/licenses/by/4.0/. The original data file is in `data/raw/` and is not modified. `01_clean.do` creates a modified version (race and sex recoded as 0/1 indicators, new `admin`, `boston` and `good_resume` indicators, added variable and value labels). The cleaned file, capstone_cleaned.dta is written to the output folder, and is not included in this repository.
+The data are licensed under the Creative Commons Attribution 4.0 International License (CC BY 4.0): https://creativecommons.org/licenses/by/4.0/. The original data file is in `data/raw/` and is not modified. `01_clean.do` creates a modified version (race and sex recoded as 0/1 indicators, new `admin`, `boston` and `good_resume` indicators, added variable and value labels). The cleaned file, `capstone_cleaned.dta`, is written to the output folder and is not included in this repository.
 
 The full data license text is included in `data/raw/LICENSE.txt`.
 
@@ -30,7 +30,7 @@ output/       tables, logs, write-up
 ```
 ## How to run
 
-Open Stata and open `do/00_master.do` and change the `cd` line to the location of the project folder on your computer. Outputs are written to `C:/Users/<username>/Documents/stata_out` (set by `global out` in `00_master.do`). On Mac or Linux, change this to any writable folder. Then run 00_master.do.
+Open `do/00_master.do` in Stata and change the `cd` line to the location of the project folder on your computer. Outputs are written to `C:/Users/<username>/Documents/stata_out` (set by `global out` in `00_master.do`). On Mac or Linux, change this to any writable folder. Then run `00_master.do`.
 
 ## Scripts
 ```
@@ -45,6 +45,6 @@ StataNow 19. `dtable` and `etable` need Stata 18 or later. No user-written packa
 
 ## Outputs
 
-A full run will produce `capstone.log`, `capstone_cleaned.dta`, `balance_table.docx`, `Table_1.docx`, and `Table_4.docx`. Copies of these from the final run (except the cleaned data) are in output/. The write-up was written seperately.
+A full run will produce `capstone.log`, `capstone_cleaned.dta`, `balance_table.docx`, `Table_1.docx`, and `Table_4.docx`. Copies of these from the final run (except the cleaned data) are in `output/`. The write-up was written separately.
 
 
