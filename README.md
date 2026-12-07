@@ -6,7 +6,7 @@ Henry Moriarty, December 1st, 2026
 Bertrand, Marianne, and Sendhil Mullainathan. 2004. "Are Emily and Greg More Employable than Lakisha and Jamal? A Field Experiment on Labor Market Discrimination." *American Economic Review* 94 (4): 991–1013. https://doi.org/10.1257/0002828042002561.
 ## Summary
 
-This project replicates Tables 1 and 4 (panel A) of Bertrand and Mullainathan (2004) from the original data. All callback rates and sample sizes match the paper; see output.writeup.docx for results and discussion. The original paper looks at racial discrimination through fictitious resumes sent in response to real job ads in Boston and Chicago with either African American sounding or White sounding names.
+This project replicates Tables 1 and 4 (panel A) of Bertrand and Mullainathan (2004) from the original data. All callback rates and sample sizes match the paper; see [the write-up] (<output/Write Up.pdf>) for results and discussion. The original paper looks at racial discrimination through fictitious resumes sent in response to real job ads in Boston and Chicago with either African American sounding or White sounding names.
 
 ## Data and license
 
