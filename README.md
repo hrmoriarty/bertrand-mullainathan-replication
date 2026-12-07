@@ -18,6 +18,8 @@ The data are licensed under the Creative Commons Attribution 4.0 International L
 
 The full license text is included in `data/raw/LICENSE.txt`.
 
+Code in do/ is released under the MIT License (see LICENSE); the data are licensed separately under CC BY 4.0.
+
 ## Folder Structure
 data/raw/     original data + LICENSE.txt (never modified)
 data/clean/   cleaned data produced by 01_clean.do
